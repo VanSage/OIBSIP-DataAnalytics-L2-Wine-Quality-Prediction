@@ -3,7 +3,7 @@
 A complete **Machine Learning Classification** project that predicts the quality of red wine using its physicochemical properties. This project demonstrates an end-to-end machine learning workflow including data preprocessing, exploratory data analysis (EDA), feature engineering, model training, evaluation, and comparison of multiple classification algorithms.
 
 ---
-
+      
 ## 📌 Project Overview
 
 Wine quality is influenced by several physicochemical properties such as acidity, alcohol content, density, sulphates, and pH. The objective of this project is to build a supervised machine learning model capable of classifying wine as **Good** or **Bad** based on these chemical characteristics.
